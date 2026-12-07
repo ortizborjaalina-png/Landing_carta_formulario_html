@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 30px;
+}
+
+.carta{
+    width: 700px;
+    margin: auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+h2{
+    text-align: center;
+    color: #8000ff;
+    margin-bottom: 15px;
+}
+
+.foto-perfil{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: block;
+    margin: 15px auto;
+    object-fit: cover;
+    border: 3px solid #8000ff;
+}
+
+p{
+    margin-bottom: 10px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+hr{
+    margin: 20px 0;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+}
+
+label{
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input,
+textarea{
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
+
+textarea{
+    height: 100px;
+    resize: none;
+}
+
+button{
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #8000ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #6600cc;
+}
